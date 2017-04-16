@@ -59,3 +59,17 @@ If a property access is followed by a LogicExpression (`||`), . This semantic wa
 const some = {}
 some.foo || 'bar' // bar
 ```
+
+### 5. 💡 Idea: Allow access of non-existent properties in test of conditional statement and expressions
+A common practice in JavaScript projects is to check the existence of a property by simply accessing the property. While this isn't as safe as properly checking the existence of a property, adding this semantic may make it easier for projects to integrate fail-explicit. By default, this feature should be disabled.
+
+**Example:**
+```js
+const foo = {}
+
+if (foo.bar) {
+  // do stuff
+}
+
+const baz = foo.bar ? 'foo' : 'bar'
+```
