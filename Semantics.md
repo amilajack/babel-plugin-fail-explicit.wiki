@@ -36,7 +36,7 @@ null - undefined
 // ^ TypeError: Unexpected coercion of type "null" and type "undefined" using "-" operator
 
 // Comparison of different types:
-const str = 12
+const str = '12'
 const num = 12
 str > num
 // ^ TypeError: Unexpected comparison of type "string" and type "number" using ">" operator
