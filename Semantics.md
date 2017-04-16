@@ -21,13 +21,19 @@ foo.bar
 ```
 
 ### 3. Restriction of operators to numbers and strings and types
-Binary operator can only be used with numbers and strings
+Operators can only be used with numbers and strings
 
 **Example:**
 ```js
 // Coercion of types that are not strings or numbers:
 new Array() + new Object()
 // ^ Unexpected coercion of type "Array" and type "Object" using "+" operator
+
+// Usage with different operators:
+'foo' * 12
+// ^ TypeError: Unexpected coercion of type "string" and type "number" using "*" operator
+null - undefined
+// ^ TypeError: Unexpected coercion of type "null" and type "undefined" using "-" operator
 
 // Comparison of different types:
 const str = 12
