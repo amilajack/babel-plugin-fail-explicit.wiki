@@ -71,5 +71,5 @@ if (foo.bar) {
   // do stuff
 }
 
-const baz = foo.bar ? 'foo' : 'bar'
+const baz = foo.bar ? 'foo' : 'bar' // bar
 ```
