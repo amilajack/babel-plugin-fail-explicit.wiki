@@ -44,3 +44,12 @@ const bar = []
 foo >= bar
 // ^ Unexpected comparison of type "Object" and type "Array" using ">=" operator
 ```
+
+### 4. Allow propagation of default values
+If a property access is followed by a LogicExpression (`||`), . This semantic was added because propagating default values using the `||` operator is a very common practice. By default, this is enabled but it can be turned off by `enforceLogicExpressionCheck` to false in the plugin's config.
+
+**Example:**
+```js
+const some = {}
+some.foo || 'bar' // bar
+```
