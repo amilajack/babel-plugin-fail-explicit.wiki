@@ -6,5 +6,7 @@ If an array index that is out of bounds is accessed, fail-explicit will throw a 
 
 example:
 ```js
-TypeError: "Array[23]" is out of bounds
+const foo = []
+foo[100]
+// ^ TypeError: "Array[23]" is out of bounds
 ```
